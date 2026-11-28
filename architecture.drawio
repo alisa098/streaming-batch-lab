@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="mk9AmVn9chaoqLZPutjc">
+    <mxGraphModel dx="1710" dy="798" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Q8n_GXyYV_Bzhhlj2lre-4" edge="1" parent="1" source="Q8n_GXyYV_Bzhhlj2lre-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Q8n_GXyYV_Bzhhlj2lre-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Q8n_GXyYV_Bzhhlj2lre-5" connectable="0" parent="Q8n_GXyYV_Bzhhlj2lre-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="JSON-события" vertex="1">
+          <mxGeometry relative="1" x="-0.0995" y="-1" as="geometry">
+            <mxPoint x="51" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Q8n_GXyYV_Bzhhlj2lre-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="&lt;b&gt;Python Producer&lt;/b&gt;&lt;div&gt;&lt;br&gt;&lt;div&gt;Источник: events.jsonl&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="180" x="270" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="Q8n_GXyYV_Bzhhlj2lre-8" edge="1" parent="1" source="Q8n_GXyYV_Bzhhlj2lre-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="Q8n_GXyYV_Bzhhlj2lre-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Q8n_GXyYV_Bzhhlj2lre-9" connectable="0" parent="Q8n_GXyYV_Bzhhlj2lre-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="События из shop_events" vertex="1">
+          <mxGeometry relative="1" x="-0.1328" y="1" as="geometry">
+            <mxPoint x="-69" y="-21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Q8n_GXyYV_Bzhhlj2lre-23" edge="1" parent="1" source="Q8n_GXyYV_Bzhhlj2lre-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="Q8n_GXyYV_Bzhhlj2lre-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Q8n_GXyYV_Bzhhlj2lre-24" connectable="0" parent="Q8n_GXyYV_Bzhhlj2lre-23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Исходные JSON из shop_events" vertex="1">
+          <mxGeometry relative="1" x="0.2173" y="-2" as="geometry">
+            <mxPoint y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Q8n_GXyYV_Bzhhlj2lre-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="&lt;b&gt;Apache Kafka&lt;/b&gt;&lt;div&gt;&lt;br&gt;&lt;div&gt;Топик: shop_events&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="180" x="270" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="Q8n_GXyYV_Bzhhlj2lre-13" edge="1" parent="1" source="Q8n_GXyYV_Bzhhlj2lre-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Q8n_GXyYV_Bzhhlj2lre-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Q8n_GXyYV_Bzhhlj2lre-15" connectable="0" parent="Q8n_GXyYV_Bzhhlj2lre-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="INSERT в processed_events&lt;div&gt;UPSERT в realtime_metrics&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.3993" y="1" as="geometry">
+            <mxPoint x="-91" y="32" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Q8n_GXyYV_Bzhhlj2lre-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="&lt;b&gt;Python Streaming Processor&lt;/b&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;div&gt;Consumer group: realtime&lt;/div&gt;&lt;div&gt;&lt;div&gt;Обработка событий и дедупликация&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Commit offset после &amp;nbsp;записи в БД&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="280" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="Q8n_GXyYV_Bzhhlj2lre-17" edge="1" parent="1" source="Q8n_GXyYV_Bzhhlj2lre-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Q8n_GXyYV_Bzhhlj2lre-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Q8n_GXyYV_Bzhhlj2lre-18" connectable="0" parent="Q8n_GXyYV_Bzhhlj2lre-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="SELECT из raw_events&amp;nbsp;&lt;div&gt;События за выбранный период&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0375" as="geometry">
+            <mxPoint x="23" y="-40" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Q8n_GXyYV_Bzhhlj2lre-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;b&gt;PostgreSQL&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); text-align: start;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); text-align: start;&quot;&gt;raw_events, processed_events&lt;/span&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;pre dir=&quot;ltr&quot; style=&quot;caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); text-align: start;&quot;&gt;&lt;code&gt;realtime_metrics, daily_metrics&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="310" x="-15" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="dKgiBWBVAZOcCeAj1qhz-2" edge="1" parent="1" source="Q8n_GXyYV_Bzhhlj2lre-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="Q8n_GXyYV_Bzhhlj2lre-12">
+          <mxGeometry relative="1" x="0.1429" as="geometry">
+            <Array as="points">
+              <mxPoint x="680" y="850" />
+              <mxPoint x="140" y="850" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dKgiBWBVAZOcCeAj1qhz-3" connectable="0" parent="dKgiBWBVAZOcCeAj1qhz-2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&amp;nbsp;UPSERT в daily_metrics&lt;div&gt;Пересчитанные суточные итоги&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.2266" y="1" as="geometry">
+            <mxPoint x="-51" y="-31" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Q8n_GXyYV_Bzhhlj2lre-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="&lt;b&gt;Python Batch Processor&lt;/b&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;div&gt;Дедупликация по event_id&lt;div&gt;Суточный пересчет по event_time&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;pre dir=&quot;ltr&quot; style=&quot;caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); text-align: start;&quot;&gt;&lt;code&gt;&lt;b&gt;Повторный пересчёт при поздних событиях&lt;/b&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="300" x="550" y="685" as="geometry" />
+        </mxCell>
+        <mxCell id="Q8n_GXyYV_Bzhhlj2lre-26" edge="1" parent="1" source="Q8n_GXyYV_Bzhhlj2lre-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.75;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="Q8n_GXyYV_Bzhhlj2lre-12">
+          <mxGeometry relative="1" x="-0.0363" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="570" />
+              <mxPoint x="620" y="635" />
+              <mxPoint x="217.5" y="635" />
+            </Array>
+            <mxPoint x="572.5" y="530" as="sourcePoint" />
+            <mxPoint x="240" y="735" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Q8n_GXyYV_Bzhhlj2lre-27" connectable="0" parent="Q8n_GXyYV_Bzhhlj2lre-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="INSERT в raw_events&lt;div&gt;все полученные сообщения&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.2167" y="2" as="geometry">
+            <mxPoint x="17" y="-32" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Q8n_GXyYV_Bzhhlj2lre-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="&lt;b&gt;Python &amp;nbsp;Raw Event Collector&lt;/b&gt;&lt;div&gt;&lt;br&gt;&lt;div&gt;Consumer group: raw_archive&lt;/div&gt;&lt;div&gt;Сохранение исходных сообщений&lt;/div&gt;&lt;div&gt;&lt;pre dir=&quot;ltr&quot; style=&quot;caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); text-align: start;&quot;&gt;&lt;b style=&quot;caret-color: rgb(51, 51, 51); color: rgb(51, 51, 51); font-family: Helvetica; text-align: center; white-space: normal;&quot;&gt;Commit offset после &amp;nbsp;записи в БД&lt;/b&gt;&lt;br&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="310" x="460" y="470" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
